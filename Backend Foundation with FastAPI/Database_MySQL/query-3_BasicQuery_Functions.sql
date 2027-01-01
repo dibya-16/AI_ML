@@ -1,6 +1,6 @@
-#dummy database file theke full code run korle ekta data base create hobe.ekhane dummydb naame create hoise.
+-- dummy database file theke full code run korle ekta data base create hobe.ekhane dummydb naame create hoise.
 
-#basic query
+-- Basic query
 
 SELECT * FROM countries;
 select * FROM departments;
@@ -34,7 +34,7 @@ select first_name, salary AS 'current salary',salary+1000 AS increased_salary
 from employees;
 
 
-#function
+-- Function
 
 SELECT first_name,UPPER(first_name) from employees;
 select cos(radians(90));

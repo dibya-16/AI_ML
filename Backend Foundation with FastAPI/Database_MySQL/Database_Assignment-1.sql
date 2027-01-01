@@ -1,7 +1,7 @@
 CREATE DATABASE UniversityDB;
 USE UniversityDB;
 
-#1.
+-- 1.
 
 create TABLE Student(
     StudentID INT PRIMARY KEY AUTO_INCREMENT,
@@ -29,7 +29,7 @@ CREATE TABLE Fees(
     FOREIGN KEY(StudentID) REFERENCES Student(StudentID) 
 );
 
-#2.
+-- 2.
 CREATE TABLE Student (
     StudentID INT PRIMARY KEY,
     FirstName VARCHAR(50) NOT NULL,
@@ -61,7 +61,7 @@ CREATE TABLE Fees (
     REFERENCES Student(StudentID)
 );
 
-#4.
+-- 4.
 
 SET SQL_SAFE_UPDATES = 0;
 
@@ -97,26 +97,26 @@ VALUES(1,"John","Doe",28,"Sales"),
 (9,"Thomas","White",31,"HR"),
 (10,"Olivia","Clark",27,"Engineering");
 
-#5.
+-- 5.
 SELECT DISTINCT Department from Employee;
 
-#6.
+-- 6.
 SELECT LastName FROM Employee
 ORDER BY Age DESC;
 
-#7. 
+-- 7. 
 SELECT LastName FROM Employee
 WHERE Age>30 AND Department='Marketing';
 
-#8.
+-- 8.
 Select * FROM Employee;
 
-#9.
+-- 9.
 Select * FROM Employee
 WHERE FirstName LIKE "%son%"
 OR LastName LIKE "%son%";
 
-#10.
+-- 10.
 
 SELECT *
 FROM Employee

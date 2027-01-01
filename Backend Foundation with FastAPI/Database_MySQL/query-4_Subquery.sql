@@ -7,7 +7,7 @@ WHERE EMPLOYEE_ID=144;
 SELECT * FROM EMPLOYEES
 WHERE SALARY <2500;
 
-#SUBQUERY
+-- SUBQUERY
 
 SELECT * FROM EMPLOYEES
 WHERE SALARY <(SELECT SALARY FROM EMPLOYEES
@@ -28,32 +28,37 @@ select SUM(salary) from employees
 where job_id=(select job_id from jobs where job_title='programmer');
 
 
-#Advanced Subquery
+-- Advanced Subquery
 
-select * from employees
+-- second highest salary all data
+select * from employees 
 where salary=(select distinct salary from employees
 order by salary DESC
 limit 1
 OFFSET 1);
 
+-- second highest salary
 select max(salary) from employees 
 where salary<(select max(salary) from employees);
 
+-- second highest salary all data
 select * from employees
 where salary=(select max(salary) from employees 
 where salary<(select max(salary) from employees));
 
+-- kon kon employee'r salary taar manager theke beshi sheta show korbe
 select * from employees AS EMP
 where salary >(select salary from employees AS MGR 
               WHERE EMP.MANAGER_ID=MGR.EMPLOYEE_ID 
              );
-
+-- kon kon employee taar manager'r moto same job kore
 select * from employees AS EMP
 where job_id =(select job_id from employees AS MGR 
               WHERE EMP.MANAGER_ID=MGR.EMPLOYEE_ID 
              );
+             
 
-# COMMON TABLE EXPRESSION(CTE)
+-- COMMON TABLE EXPRESSION(CTE)
 
 
 WITH TEMP AS (

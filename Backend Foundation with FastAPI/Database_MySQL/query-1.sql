@@ -1,4 +1,5 @@
 
+CREATE DATABASE Phitron;
 USE Phitron;
 
 
@@ -27,6 +28,6 @@ WHERE Roll=1;
 DELETE FROM Student
 WHERE Roll= 2;
 
-SET SQL_SAFE_UPDATES=0 # 0 means off and 1 dile on hobe.onk shomoy laage eta
+SET SQL_SAFE_UPDATES=0 # 0 means off and 1 dile on hobe.onk shomoy eta use korte hoy
 
 

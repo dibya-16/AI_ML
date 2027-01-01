@@ -1,6 +1,6 @@
 USE Phitron;
-#Different 4 ways of constraints use:
-#1.
+-- Different 4 ways of constraints use:
+-- way one: mainly etai beshi use hoy
 CREATE TABLE Student(
     Roll CHAR(4) PRIMARY KEY,
     Name VARCHAR(50) NOT NULL,
@@ -8,7 +8,7 @@ CREATE TABLE Student(
     Address VARCHAR(250),
     Age INT CHECK(Age>18)
 );
-#2.
+-- way 2:
 CREATE TABLE Student(
     Roll CHAR(4) ,
     Name VARCHAR(50),
@@ -19,34 +19,26 @@ CREATE TABLE Student(
     UNIQUE(Email),
     CHECK(Age>18)
 );
-#3.
+-- way 3:
 CREATE TABLE Student(
     Roll CHAR(4) ,
     Name VARCHAR(50),
     Email VARCHAR(60),
     Address VARCHAR(250),
     Age INT,
-    Roll CHAR(4) ,
-    Name VARCHAR(50),
-    Email VARCHAR(60),
-    Address VARCHAR(250),
-    Age INT,
+    
     CONSTRAINT PRIMARY KEY(Roll),
     CONSTRAINT UNIQUE(Email),
     CONSTRAINT CHECK(Age>18)
 );
-#4.
+-- way 4:
 CREATE TABLE Student(
     Roll CHAR(4) ,
     Name VARCHAR(50),
     Email VARCHAR(60),
     Address VARCHAR(250),
     Age INT,
-    Roll CHAR(4) ,
-    Name VARCHAR(50),
-    Email VARCHAR(60),
-    Address VARCHAR(250),
-    Age INT,
+    
     CONSTRAINT pk_rule PRIMARY KEY(Roll),
     CONSTRAINT unique_rule UNIQUE(Email),
     CONSTRAINT check_rule CHECK(Age>18)
@@ -61,7 +53,8 @@ CREATE TABLE Library(
 
 );
 
-# Composite Primary Key create: 
+-- Composite Primary Key create: 
+
 CREATE TABLE Course
 (
     CourseName VARCHAR(30),
@@ -72,6 +65,8 @@ CREATE TABLE Course
 
 
 );
+
+
 
 SELECT * FROM Student;
 
