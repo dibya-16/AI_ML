@@ -11,7 +11,7 @@
 # alembic downgrade -1 (ekhane kono column downgrade means delete korte chaile korte parbo.eta terminal ah run korar aage then jekhane jekhane oi column tah likhecilam oigulau shoraia felte hobe.like ami auth file ah phone number add korechilam)
 #pip freeze > requirements.txt (eibhabe ei file tah create korbo. then jah jah install korsi oigula likhbo)
 # amra sqlite database diye deploy korar jonno project github ah upload korar por render website ah giye project deploy korbo. then live hobe..live link pabo
-# amra postgresql database diye deploy korar jonno  aage supabase website ah kaaj ache.oikhan theke SQLALCHEMY_DATABASE_URL create kore code ah boshate hobe.then github ah code push korar por render diyei deploy korbo.then project live hobe.live link pabo render thekei.
+# amra postgresql database diye deploy korar jonno  aage supabase website ah kaaj ache.supabase ah project create er shomoy password tah mone rakhte hobe.then project create hole direct ah click korbo then session polar select, then type hobe URI.oikhan theke URL create kore code ah boshate hobe.then github ah code push korar por render diyei deploy korbo.then project live hobe.live link pabo render thekei.
 
 #pip install pytest (unit testing kore) and pytest run korte command diteh hoy just pytest in terminal. and amra test er jonno shob folder,file, function name test likhe start korte hobe.then underscore diye onno naam
 #pip install httpx. also for testing
@@ -21,7 +21,7 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy.ext.declarative import declarative_base
-SQLALCHEMY_DATABASE_URL = 'postgresql://postgres:Dibya6134@localhost/ToDoApplicationDatabase' #ekhane supabase ah j link tah create hobe oi link tah dibo.
+SQLALCHEMY_DATABASE_URL = 'postgresql://postgres:Dibya6134@localhost/ToDoApplicationDatabase' #ekhane supabase ah j URL tah create hobe oi URL tah dibo.
 
 engine = create_engine(SQLALCHEMY_DATABASE_URL)
 
