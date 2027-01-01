@@ -10,7 +10,7 @@
 # alembic upgrade d17710413fb2(revision file id) (eta diye terminal ah enter korle then update column database ah show korbe)
 # alembic downgrade -1 (ekhane kono column downgrade means delete korte chaile korte parbo.eta terminal ah run korar aage then jekhane jekhane oi column tah likhecilam oigulau shoraia felte hobe.like ami auth file ah phone number add korechilam)
 #pip freeze > requirements.txt (eibhabe ei file tah create korbo. then jah jah install korsi oigula likhbo)
-# amra sqlite database diye deploy korar jonno project github ah upload korar por render website ah giye project deploy korbo. then live hobe..live link pabo
+# amra sqlite database diye deploy korar jonno project github ah upload korar por render website ah giye project deploy korbo. then live hobe..live link pabo render thekei
 
 
 from sqlalchemy import create_engine
